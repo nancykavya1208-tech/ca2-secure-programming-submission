@@ -24,7 +24,6 @@ load_dotenv()
 app.secret_key = os.environ["SECRET_KEY"]
 DB = os.environ.get("APP_DB", os.path.join(os.path.dirname(os.path.abspath(__file__)), "expenses.db"))
 
-
 def db():
     if "db" not in g:
         g.db = sqlite3.connect(DB)
